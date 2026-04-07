@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Class/Class.iml" filepath="$PROJECT_DIR$/Class/Class.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Form/Form.iml" filepath="$PROJECT_DIR$/Form/Form.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Form_Praveen/Form_Praveen.iml" filepath="$PROJECT_DIR$/Form_Praveen/Form_Praveen.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HelloServlet/HelloServlet.iml" filepath="$PROJECT_DIR$/HelloServlet/HelloServlet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Praveen/Praveen.iml" filepath="$PROJECT_DIR$/Praveen/Praveen.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RegForm/RegForm.iml" filepath="$PROJECT_DIR$/RegForm/RegForm.iml" />
+      <module fileurl="file://$PROJECT_DIR$/docs/docs.iml" filepath="$PROJECT_DIR$/docs/docs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/examples/examples.iml" filepath="$PROJECT_DIR$/examples/examples.iml" />
+      <module fileurl="file://$PROJECT_DIR$/labExam/labExam.iml" filepath="$PROJECT_DIR$/labExam/labExam.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/webapps.iml" filepath="$PROJECT_DIR$/.idea/webapps.iml" />
+    </modules>
+  </component>
+</project>

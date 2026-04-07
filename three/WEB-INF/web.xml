@@ -1,0 +1,13 @@
+<web-app>
+    
+    <servlet>
+        <servlet-name>three</servlet-name>
+        <servlet-class>three</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>three</servlet-name>
+        <url-pattern>/three</url-pattern>
+    </servlet-mapping>
+    
+</web-app>

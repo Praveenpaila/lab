@@ -1,0 +1,13 @@
+<web-app>
+    
+    <servlet>
+        <servlet-name>RegForm</servlet-name>
+        <servlet-class>RegForm</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>RegForm</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+    
+</web-app>

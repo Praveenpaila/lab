@@ -1,0 +1,10 @@
+<web-app>
+    <servlet>
+        <servlet-name>second</servlet-name>
+        <servlet-class>second</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>second</servlet-name>
+        <url-pattern>/name</url-pattern>
+    </servlet-mapping>
+</web-app>
